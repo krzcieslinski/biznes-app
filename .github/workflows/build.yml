@@ -27,8 +27,8 @@ jobs:
       - name: Budowanie pliku APK Release
         run: flutter build apk --release
 
-      - name: Wysyłanie gotowego pliku na Twój profil GitHub
-        uses: actions/upload-artifact@v3
+      - name: Wysyłanie gotowego pliku na Twój profil GitHub        uses: actions/upload-artifact@v4
+
         with:
           name: GotowaAplikacja
           path: build/app/outputs/flutter-apk/app-release.apk
